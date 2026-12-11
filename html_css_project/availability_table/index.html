@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Availability Table</title>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+    <table>
+        <caption>Weekly Meeting Availability Schedule</caption>
+        <thead>
+            <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Monday</th>
+                <th scope="col">Tuesday</th>
+                <th scope="col">wednesday</th>
+                <th scope="col">Thursday</th>
+                <th scope="col">Friday</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th class="time" scope="row">8:00 am</th>
+                <td class="available-4" aria-label="4 available">HTML Course</td>
+                <td class="available-0" aria-label="0 available">CSS Course</td>
+                <td class="available-5" aria-label="5+ available">JavaScript Course</td>
+                <td class="available-5" aria-label="5+ available">Git Course</td>
+                <td class="available-3" aria-label="3 available">Responsive Web Design Course</td>
+            </tr>
+            <tr class="half">
+                <th class="time" scope="row">10:00 am</th>
+                <td class="available-3" aria-label="3 available">CSS Course</td>
+                <td class="available-2" aria-label="2 available">JavaScript Course</td>
+                <td class="available-2" aria-label="2 available">Git Course</td>
+                <td class="available-1" aria-label="1 available">Responsive Web Design Course</td>
+                <td class="available-1" aria-label="1 available">HTML Course</td>
+            </tr>
+            <tr class="half">
+                <th class="time" scope="row">12:00pm</th>
+                <td class="available-2" aria-label="2 available">JavaScript Course</td>
+                <td class="available-2" aria-label="2 available">Git Course</td>
+                <td class="available-3" aria-label="3 available">Responsive Web Design Course</td>
+                <td class="available-3" aria-label="3 available">HTML Course</td>
+                <td class="available-4" aria-label="4 available">CSS Course</td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row">2:00pm</th>
+                <td class="available-4" aria-label="4 available">Git Course</td>
+                <td class="available-5" aria-label="5+ available">Responsive Web Design Course</td>
+                <td class="available-5" aria-label="5+ available">HTML Course</td>
+                <td class="available-1" aria-label="1 available">CSS Course</td>
+                <td class="available-1" aria-label="1 available">JavaScript Course</td>
+            </tr>
+            <tr class="sharp">
+                <th class="time" scope="row">4:00pm</th>
+                <td class="available-4" aria-label="4 available">Responsive Web Design Course</td>
+                <td class="available-1" aria-label="1 available">HTML Course</td>
+                <td class="available-3" aria-label="3 available">CSS Course</td>
+                <td class="available-2" aria-label="2 available">JavaScript Course</td>
+                <td class="available-5" aria-label="5+ available">Git Course</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div id="legend"><span>Availability</span>
+    <div id="legend-gradient"></div>
+    </div>
+</body>
+
+</html>
